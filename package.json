@@ -28,15 +28,15 @@
     "check": "npm run lint && npm run typecheck && npm test && npm run build"
   },
   "devDependencies": {
-    "@eslint/js": "^9.39.5",
-    "@playwright/test": "^1.65.1",
-    "@types/chrome": "^0.3.7",
-    "@vitest/coverage-v8": "^5.1.1",
-    "eslint": "^9.39.5",
-    "globals": "^17.14.0",
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.2",
+    "@types/chrome": "^0.3.9",
+    "@vitest/coverage-v8": "^5.1.2",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
     "happy-dom": "^21.0.4",
-    "prettier": "^3.10.1",
-    "typescript": "^5.9.3",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2",
     "vitest": "^5.1.1",
     "wxt": "^0.21.5"
   },
